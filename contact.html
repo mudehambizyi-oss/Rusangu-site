@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us - Rusangu University Biomedical Sciences</title>
+  <style>
+    /* Full page background color */
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+      background-color: #1e3d59; /* deep blue background */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Form container */
+    .contact-form-container {
+      background-color: #ffbf00; /* golden form box */
+      padding: 30px;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 600px;
+      text-align: center;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    }
+
+    .contact-form-container h1 {
+      margin-bottom: 20px;
+      color: #1e3d59; /* text color */
+    }
+
+    .contact-form-container input,
+    .contact-form-container textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+
+    .contact-form-container button {
+      background-color: #1e3d59;
+      color: white;
+      padding: 10px 20px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .contact-form-container button:hover {
+      background-color: #ff8000;
+    }
+
+    .contact-form-container .contact-info {
+      margin-top: 20px;
+      font-size: 1.1em;
+      color: #1e3d59;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contact-form-container">
+    <h1>Contact Us</h1>
+    <form action="#" method="post">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Your full name"><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="your.email@example.com"><br><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea><br><br>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <p class="contact-info">Phone: 0976590601 / 097305358 | Email: mudehambizyi@gmail.com</p>
+  </div>
+
+</body>
+</html>

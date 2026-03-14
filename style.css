@@ -1,0 +1,311 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Header / Hero Section */
+.hero {
+  height: 80vh;
+  background: linear-gradient(135deg, #004080, #00bfff, #00ffbf);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #ffbf00;
+  color: #004080;
+  font-weight: bold;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff8000;
+  color: white;
+}
+
+/* Navigation */
+nav {
+  background: #004080;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffbf00;
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 40px 20px;
+  gap: 20px;
+}
+
+.feature-card {
+  background: linear-gradient(135deg, #00bfff, #004080);
+  color: white;
+  padding: 30px;
+  width: 250px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #004080;
+  color: #ffbf00;
+  font-weight: bold;
+}
+/* Smaller hero for inner pages */
+.hero-small {
+  height: 50vh;
+  background: linear-gradient(135deg, #004080, #00bfff, #00ffbf);
+}
+
+/* Contact section layout */
+.contact-section {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.contact-section .feature-card {
+  background: linear-gradient(135deg, #00ffbf, #004080);
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 40px 20px;
+}
+
+.feature-card {
+  background: linear-gradient(135deg, #00bfff, #004080);
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+}/* Images inside Microbiology and Histopathology cards */
+.card-images {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.card-images img {
+  width: 48%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card-images img:hover {
+  transform: scale(1.05);
+}
+
+/* Grid layout for all cards */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin: 40px 20px;
+}
+
+/* Feature card styling */
+.feature-card {
+  background: linear-gradient(135deg, #00bfff, #004080);
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s forwards;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+}
+
+/* Animation delay for cards */
+.feature-card:nth-child(1) { animation-delay: 0.1s; }
+.feature-card:nth-child(2) { animation-delay: 0.2s; }
+.feature-card:nth-child(3) { animation-delay: 0.3s; }
+.feature-card:nth-child(4) { animation-delay: 0.4s; }
+.feature-card:nth-child(5) { animation-delay: 0.5s; }
+.feature-card:nth-child(6) { animation-delay: 0.6s; }
+.feature-card:nth-child(7) { animation-delay: 0.7s; }
+.feature-card:nth-child(8) { animation-delay: 0.8s; }
+.feature-card:nth-child(9) { animation-delay: 0.9s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}/* University Info Section */
+.university-info {
+  background: linear-gradient(135deg, #00ffbf, #004080);
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 15px;
+  margin: 40px 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+  animation: fadeInUp 1s forwards;
+}
+
+.university-info h2 {
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.4);
+}
+
+.university-info p {
+  font-size: 1.2em;
+  line-height: 1.6;
+}.hero {
+  text-align: center;
+  background: linear-gradient(to right, #1e3d59, #f5f0e1);
+  color: white;
+  padding: 60px 20px;
+}
+
+.lab-image {
+  width: 100%;          /* full width */
+  max-height: 400px;    /* keeps it from being too tall */
+  object-fit: cover;    /* crops nicely */
+  border-radius: 12px;  /* rounded corners */
+  margin-top: 20px;     
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2); /* subtle shadow */
+{ /* Contact Section */
+.contact-section {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Image styling */
+.contact-image img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+/* Full page background color */
+.contact-section {
+  background-color: #1e3d59;   /* deep blue, you can change */
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Form container */
+.contact-form-container {
+  background: #ffbf00;  /* golden color for contrast */
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.contact-form-container h1 {
+  margin-bottom: 20px;
+  color: #1e3d59;   /* text color matches background */
+}
+
+.contact-form-container input,
+.contact-form-container textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.contact-form-container button {
+  background-color: #1e3d59;
+  color: white;
+  padding: 10px 20px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.contact-form-container button:hover {
+  background-color: #ff8000;
+}
+
+.contact-form-container .contact-info {
+  margin-top: 20px;
+  font-size: 1.1em;
+  color: #1e3d59;
+}
